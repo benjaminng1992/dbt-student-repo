@@ -1527,14 +1527,14 @@ dbt ls --profiles-dir _prod_profiles --target dev --state target-prod --select s
 
 Then try to build the modified model:
 ```
-dbt run-operation drop_dev_schemas --profiles-dir _prod_profiles
-dbt run --profiles-dir _prod_profiles --target dev --state target-prod --select state:modified
+dbt run-operation drop_dev_schemas --profiles-dir prod_profiles
+dbt run --profiles-dir prod_profiles --target dev --state target-prod --select state:modified
 ```
 
 ### Deferring state
 ```
-dbt run-operation drop_dev_schemas --profiles-dir _prod_profiles
-dbt run --profiles-dir _prod_profiles --target dev --state target-prod --select state:modified --defer
+dbt run-operation drop_dev_schemas --profiles-dir prod_profiles
+dbt run --profiles-dir prod_profiles --target dev --state target-prod --select state:modified --defer
 ```
 
 ## Impementing Slim CI and Production Pipelines
